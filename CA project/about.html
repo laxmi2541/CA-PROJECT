@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Sushant Kumar & Associates | Chartered Accountants</title>
+    <meta name="description"
+        content="Learn about Sushant Kumar & Associates. Discover our mission, vision, and core values of integrity, confidentiality, and professional excellence.">
+    <meta name="keywords"
+        content="About Sushant Kumar Associates, Chartered Accountants Patna, Firm profile, Mission Vision Values">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./assets/images/logo.png">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- AOS Animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+</head>
+
+<body>
+
+    <!-- Page Transition Loader -->
+    <div class="page-transition"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Header & Sticky Navbar -->
+    <header>
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <img src="./assets/images/logo.png" alt="Sushant Kumar & Associates Logo">
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link active">About Us</a></li>
+
+                <li class="nav-dropdown">
+                    <a href="services.html" class="nav-link">Services <i class="fa-solid fa-chevron-down"
+                            style="font-size: 0.75rem; margin-left: 4px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="services.html#income-tax">Direct Taxation & Filing <i class="fa-solid fa-chevron-right"></i></a></li>
+                        <li><a href="services.html#gst-registration">Indirect Taxation & GST <i class="fa-solid fa-chevron-right"></i></a></li>
+                        <li><a href="services.html#statutory-audit">Audit & Assurance Services <i class="fa-solid fa-chevron-right"></i></a></li>
+                        <li><a href="services.html#incorporation">Corporate & Company Law <i class="fa-solid fa-chevron-right"></i></a></li>
+                        <li><a href="services.html#accounting">Accounting & Bookkeeping <i class="fa-solid fa-chevron-right"></i></a></li>
+                        <li><a href="services.html#financial-consulting">Financial Advisory <i class="fa-solid fa-chevron-right"></i></a></li>
+                    </ul>
+                </li>
+
+                <li><a href="industries.html" class="nav-link">Industries</a></li>
+                <li><a href="resources.html" class="nav-link">Resources</a></li>
+                <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="right-nav">
+                <button class="search-toggle" aria-label="Open Search"><i
+                        class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme"><i
+                        class="fa-solid fa-moon"></i></button>
+                <a href="contact.html" class="btn btn-primary">Contact Us</a>
+                <button class="mobile-toggle" aria-label="Toggle Mobile Menu"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay">
+        <button class="search-close" aria-label="Close Search">&times;</button>
+        <div class="search-form-container">
+            <form action="resources.html" method="GET">
+                <input type="text" name="q" class="search-input" placeholder="Search services, due dates, guides..."
+                    required autocomplete="off">
+                <button type="submit" class="search-submit-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>About Our Firm</h1>
+            <ul class="breadcrumbs">
+                <li><a href="index.html">Home</a></li>
+                <li>About Us</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Firm Profile Section -->
+    <section class="profile-section" data-aos="fade-up">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text-col">
+                    <h2>Sushant Kumar & Associates</h2>
+                    <p class="about-lead">Sushant Kumar & Associates is an established and highly regarded Chartered
+                        Accountant firm in Patna, Bihar, comprising a team of experienced professionals dedicated to
+                        delivering top-tier accounting, auditing, regulatory, and corporate financial advisory services.
+                    </p>
+                    <p class="about-paragraph">Founded with a vision to streamline complex corporate regulations and tax
+                        compliances, our firm assists corporate clients, MSMEs, small businesses, and high-net-worth
+                        individuals to construct stable financial frameworks. We function as reliable advisors,
+                        maintaining the highest levels of transparency and confidentiality in each audit and filing task
+                        we execute.</p>
+                    <p class="about-paragraph">As a firm, we abide strictly by the professional guidelines and ethical
+                        codes framed by the Institute of Chartered Accountants of India (ICAI). We believe in a
+                        structured, client-centric methodology that addresses problems proactively, eliminating
+                        compliance risks before they emerge.</p>
+                </div>
+                <div class="about-image-col">
+                    <img src="./assets/images/about_office.png" alt="Sushant Kumar & Associates Office" class="about-profile-img">
+                </div>
+                <div class="glass-card about-card">
+                    <h3>Our Foundations</h3>
+                    <div class="foundation-item">
+                        <h4><i class="fa-solid fa-eye"></i> Our Vision</h4>
+                        <p>To be recognized as a leading professional advisory firm that empowers businesses with
+                            precise compliance and strategic financial insights.</p>
+                    </div>
+                    <div class="foundation-item">
+                        <h4><i class="fa-solid fa-bullseye"></i> Our Mission</h4>
+                        <p>To deliver superior audit, taxation, and advisory services using state-of-the-art methods
+                            while maintaining absolute professional ethics, integrity, and confidentiality.</p>
+                    </div>
+                    <div class="foundation-item">
+                        <h4><i class="fa-solid fa-gem"></i> Our Values</h4>
+                        <p>Integrity, Trust, Confidentiality, and Excellence form the four pillars of our professional
+                            practice and client relationships.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section data-aos="fade-up" class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-item" data-aos="fade-up">
+                <h3 class="stat-number" data-target="15" data-suffix="+">0+</h3>
+                <p>Years of Practice</p>
+            </div>
+            <div class="stat-item" data-aos="fade-up">
+                <h3 class="stat-number" data-target="1500" data-suffix="+">0+</h3>
+                <p>Clients Advised</p>
+            </div>
+            <div class="stat-item" data-aos="fade-up">
+                <h3 class="stat-number" data-target="26" data-suffix="+">0+</h3>
+                <p>Service Offerings</p>
+            </div>
+            <div class="stat-item" data-aos="fade-up">
+                <h3 class="stat-number" data-target="100" data-suffix="%">0%</h3>
+                <p>Compliance Rate</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / Client Centric Section -->
+    <section class="values-section" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Client-Centric Approach</h2>
+                <p>We work collaboratively to design solutions that prioritize client confidentiality, compliance
+                    accuracy, and clear communication.</p>
+            </div>
+            <div class="grid-3">
+                <div class="glass-card value-card-about">
+                    <h3><i class="fa-solid fa-briefcase"></i> Industry Experience</h3>
+                    <p>Our team brings deep expertise across diverse economic sectors, allowing us to customize
+                        accounting and filing procedures for individual business needs.</p>
+                </div>
+                <div class="glass-card value-card-about">
+                    <h3><i class="fa-solid fa-shield"></i> Rigorous Ethics</h3>
+                    <p>We stand firm on ICAI standards. We do not participate in hyperbole, promotion, or misleading
+                        assertions. Every reporting process is accurate and complete.</p>
+                </div>
+                <div class="glass-card value-card-about">
+                    <h3><i class="fa-solid fa-user-tie"></i> Dedicated Advisory</h3>
+                    <p>Clients receive direct channels of communication to their assigned partners, ensuring fast
+                        resolution of critical direct tax or audit concerns.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Journey Timeline -->
+    <section class="values-section" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Journey</h2>
+                <p>Milestones that define our growth and commitment to professional excellence.</p>
+            </div>
+            <div class="timeline-journey">
+                <div class="journey-item" data-aos="fade-up">
+                    <div class="journey-badge">01</div>
+                    <div class="journey-card glass-card">
+                        <h3>Firm Establishment</h3>
+                        <p>Sushant Kumar & Associates was founded in Patna with a vision to provide world-class chartered accountancy services in Bihar.</p>
+                    </div>
+                </div>
+                <div class="journey-item" data-aos="fade-up">
+                    <div class="journey-badge">02</div>
+                    <div class="journey-card glass-card">
+                        <h3>Corporate Client Expansion</h3>
+                        <p>Expanded our clientele to serve corporate entities, MSMEs, and high-net-worth individuals across multiple industries.</p>
+                    </div>
+                </div>
+                <div class="journey-item" data-aos="fade-up">
+                    <div class="journey-badge">03</div>
+                    <div class="journey-card glass-card">
+                        <h3>Digital Transformation</h3>
+                        <p>Adopted digital-first workflows for GST, e-filing, and cloud-based accounting, ensuring faster turnarounds for clients.</p>
+                    </div>
+                </div>
+                <div class="journey-item" data-aos="fade-up">
+                    <div class="journey-badge">04</div>
+                    <div class="journey-card glass-card">
+                        <h3>Industry Leadership</h3>
+                        <p>Established ourselves as trusted advisors across 10+ industries with 1500+ clients and a 100% compliance track record.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet the Team -->
+    <section data-aos="fade-up">
+        <div class="container">
+            <div class="section-header">
+                <h2>Meet Our Team</h2>
+                <p>Our experienced professionals bring deep domain expertise and unwavering commitment to every engagement.</p>
+            </div>
+            <div class="grid-3 team-grid">
+                <div class="glass-card team-card" style="text-align: center; padding: 40px 30px;">
+                    <img src="./assets/images/founder.png" alt="Sushant Kumar - Founder" style="width: 140px; height: 140px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; border: 4px solid rgba(22, 163, 74, 0.2);">
+                    <h3 style="margin-bottom: 6px;">CA Sushant Kumar</h3>
+                    <p style="color: var(--accent-color); font-weight: 600; font-size: 0.9rem; margin-bottom: 12px;">Founder & Managing Partner</p>
+                    <p style="color: var(--text-muted); font-size: 0.92rem; line-height: 1.7;">A seasoned Chartered Accountant with deep expertise in taxation, audit, and corporate compliance. Guiding the firm's vision and client-centric methodology.</p>
+                </div>
+                <div class="glass-card team-card" style="text-align: center; padding: 40px 30px;">
+                    <img src="./assets/images/partner.png" alt="Senior Partner" style="width: 140px; height: 140px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; border: 4px solid rgba(22, 163, 74, 0.2);">
+                    <h3 style="margin-bottom: 6px;">Senior Partner</h3>
+                    <p style="color: var(--accent-color); font-weight: 600; font-size: 0.9rem; margin-bottom: 12px;">Tax & Compliance Head</p>
+                    <p style="color: var(--text-muted); font-size: 0.92rem; line-height: 1.7;">Specializing in direct and indirect taxation, ensuring every filing is accurate, timely, and fully compliant with the latest regulatory frameworks.</p>
+                </div>
+                <div class="glass-card team-card" style="text-align: center; padding: 40px 30px;">
+                    <img src="./assets/images/advisor.png" alt="Advisory Lead" style="width: 140px; height: 140px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; border: 4px solid rgba(22, 163, 74, 0.2);">
+                    <h3 style="margin-bottom: 6px;">Advisory Lead</h3>
+                    <p style="color: var(--accent-color); font-weight: 600; font-size: 0.9rem; margin-bottom: 12px;">Financial Advisory & Audit</p>
+                    <p style="color: var(--text-muted); font-size: 0.92rem; line-height: 1.7;">Expert in statutory audits, financial consulting, and startup advisory. Delivering strategic insights that drive informed business decisions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Actions -->
+    <div class="floating-actions">
+        <a href="https://wa.me/919899705815" target="_blank" class="btn-float btn-whatsapp"
+            aria-label="Contact via WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="tel:+919899705815" class="btn-float btn-phone" aria-label="Call Office Phone"><i
+                class="fa-solid fa-phone"></i></a>
+    </div>
+
+    <!-- Back to top button -->
+    <div class="back-to-top" id="backToTop" aria-label="Back to Top"><i class="fa-solid fa-arrow-up"></i></div>
+
+    <!-- Main Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <img src="./assets/images/logo.png" alt="Sushant Kumar & Associates Logo">
+                <p>Sushant Kumar & Associates is a registered Chartered Accountant firm offering premium auditing,
+                    taxation, business setup, and strategic advisory services. Guided by professional ethics, accuracy,
+                    and absolute confidentiality.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="LinkedIn Profile"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link" aria-label="Twitter Profile"><i
+                            class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="social-link" aria-label="Facebook Profile"><i
+                            class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="industries.html">Industries Served</a></li>
+                    <li><a href="resources.html">Resources & Due Dates</a></li>
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Tax & Audit Services</h4>
+                <ul class="footer-links">
+                    <li><a href="services.html#income-tax">Income Tax Returns</a></li>
+                    <li><a href="services.html#gst-registration">GST Registrations</a></li>
+                    <li><a href="services.html#gst-return">GST Returns Filing</a></li>
+                    <li><a href="services.html#statutory-audit">Statutory Audit</a></li>
+                    <li><a href="services.html#incorporation">LLP & Company Setup</a></li>
+                    <li><a href="services.html#accounting">Bookkeeping & CFO</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Registered Office</h4>
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Office No. 214, 2nd Floor, Grand Plaza, Fraser Road, Patna, Bihar - 800001, India</span>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <a href="tel:+919899705815" style="color: inherit;">+91 98997 05815</a>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:sushantkrca@gmail.com" style="color: inherit;">sushantkrca@gmail.com</a>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>Mon - Sat: 10:00 AM - 6:30 PM</span>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Sushant Kumar & Associates. All rights reserved. Managed in compliance with ICAI Guidelines.
+            </p>
+            <div class="footer-bottom-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="sitemap.html">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <!-- Main JS -->
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

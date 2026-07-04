@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Sushant Kumar & Associates | Chartered Accountants</title>
+    <meta name="description" content="Explore our professional services including auditing, income tax return filing, GST registration, company incorporation, and corporate advisory.">
+    <meta name="keywords" content="Audit services, GST registration Patna, ITR filing, LLP incorporation, ROC compliance Patna">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./assets/images/logo.png">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- AOS Animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+</head>
+<body>
+
+    <!-- Page Transition Loader -->
+    <div class="page-transition"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Header & Sticky Navbar -->
+    <header>
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <img src="./assets/images/logo.png" alt="Sushant Kumar & Associates Logo">
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                
+                <!-- Dropdown for Services -->
+                <li class="nav-dropdown">
+                    <a href="services.html" class="nav-link">Services <i class="fa-solid fa-chevron-down" style="font-size: 0.75rem; margin-left: 4px;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="services.html#income-tax">Direct Taxation & Filing <i class="fa-solid fa-chevron-right"></i></a></li>
+                        <li><a href="services.html#gst-registration">Indirect Taxation & GST <i class="fa-solid fa-chevron-right"></i></a></li>
+                        <li><a href="services.html#statutory-audit">Audit & Assurance Services <i class="fa-solid fa-chevron-right"></i></a></li>
+                        <li><a href="services.html#incorporation">Corporate & Company Law <i class="fa-solid fa-chevron-right"></i></a></li>
+                        <li><a href="services.html#accounting">Accounting & Bookkeeping <i class="fa-solid fa-chevron-right"></i></a></li>
+                        <li><a href="services.html#financial-consulting">Financial Advisory <i class="fa-solid fa-chevron-right"></i></a></li>
+                    </ul>
+                </li>
+                
+                <li><a href="industries.html" class="nav-link">Industries</a></li>
+                <li><a href="resources.html" class="nav-link">Resources</a></li>
+                <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="right-nav">
+                <button class="search-toggle" aria-label="Open Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme"><i class="fa-solid fa-moon"></i></button>
+                <a href="contact.html" class="btn btn-primary">Contact Us</a>
+                <button class="mobile-toggle" aria-label="Toggle Mobile Menu"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay">
+        <button class="search-close" aria-label="Close Search">&times;</button>
+        <div class="search-form-container">
+            <form action="resources.html" method="GET">
+                <input type="text" name="q" class="search-input" placeholder="Search services, due dates, guides..." required autocomplete="off">
+                <button type="submit" class="search-submit-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Our Professional Services</h1>
+            <ul class="breadcrumbs">
+                <li><a href="index.html">Home</a></li>
+                <li>Services</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Direct & Indirect Taxation -->
+    <section data-aos="fade-up" id="taxation">
+        <div class="container">
+            <div class="section-header">
+                <h2>Direct & Indirect Taxation</h2>
+                <p>Ensuring compliance with statutory laws, planning income tax, and managing GST obligations.</p>
+            </div>
+            <div class="grid-3">
+                <div class="glass-card service-card" id="income-tax" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-calculator"></i></div>
+                    <h3>Income Tax Filing</h3>
+                    <p>Computation of total income and timely filing of Income Tax Returns (ITR) for salaried individuals, HUFs, partnerships, and corporate entities.</p>
+                </div>
+                <div class="glass-card service-card" id="gst-registration" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-stamp"></i></div>
+                    <h3>GST Registration</h3>
+                    <p>Obtaining new GST registration, amendments, cancellation of GSTIN, and managing response queries from GST authorities.</p>
+                </div>
+                <div class="glass-card service-card" id="gst-return" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-file-invoice"></i></div>
+                    <h3>GST Return Filing</h3>
+                    <p>Accurate verification of purchase-sales registers and monthly filing of GSTR-1, GSTR-3B, GSTR-9, and GST reconciliation statement GSTR-9C.</p>
+                </div>
+                <div class="glass-card service-card" id="tax-planning" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-money-bill-trend-up"></i></div>
+                    <h3>Tax Planning</h3>
+                    <p>Advising on lawful deductions, exemptions, and investments in compliance with direct tax provisions to optimize liability.</p>
+                </div>
+                <div class="glass-card service-card" id="tax-advisory" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-briefcase"></i></div>
+                    <h3>Tax Advisory</h3>
+                    <p>Structuring contracts, advisory on double taxation avoidance agreements (DTAA), transfer pricing audits, and representing before CIT (Appeals).</p>
+                </div>
+                <div class="glass-card service-card" id="tds-compliance" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-percent"></i></div>
+                    <h3>TDS Compliance</h3>
+                    <p>Obtaining TAN, computation of withholding taxes, online quarterly e-filing of TDS returns (Forms 24Q, 26Q, 27Q), and generating Form 16/16A.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audit & Assurance -->
+    <section data-aos="fade-up" id="audit" class="values-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Audit & Assurance Services</h2>
+                <p>Providing independent evaluation of financial statements to ensure transparency and trust.</p>
+            </div>
+            <div class="grid-3">
+                <div class="glass-card service-card" id="statutory-audit" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-building-shield"></i></div>
+                    <h3>Statutory Audit</h3>
+                    <p>Comprehensive verification of company books in accordance with Companies Act, 2013 and standard accounting policies.</p>
+                </div>
+                <div class="glass-card service-card" id="internal-audit" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-arrows-spin"></i></div>
+                    <h3>Internal Audit</h3>
+                    <p>Assessing the efficacy of internal operational control systems, corporate risk management parameters, and corporate governance compliance.</p>
+                </div>
+                <div class="glass-card service-card" id="tax-audit" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                    <h3>Tax Audit</h3>
+                    <p>Conducting detailed tax audits under Section 44AB of the Income Tax Act, 1961, and preparing Form 3CA/3CB and Form 3CD.</p>
+                </div>
+                <div class="glass-card service-card" id="bank-audit" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-landmark"></i></div>
+                    <h3>Bank Audit</h3>
+                    <p>Conducting concurrent audits, revenue audits, stock audits, and statutory branch audits for leading public and cooperative banks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Setup & Corporate Registrations -->
+    <section data-aos="fade-up" id="business-incorporation">
+        <div class="container">
+            <div class="section-header">
+                <h2>Business Setup & Incorporation</h2>
+                <p>Complete regulatory assistance in creating a legal corporate entity and managing initial filings.</p>
+            </div>
+            <div class="grid-3">
+                <div class="glass-card service-card" id="incorporation" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-city"></i></div>
+                    <h3>Company Incorporation</h3>
+                    <p>Drafting MoA, AoA, obtaining DIN, DSC, name reservation approval, SPICe+ form filing for Private Limited and One Person Company.</p>
+                </div>
+                <div class="glass-card service-card" id="llp-registration" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-users-gear"></i></div>
+                    <h3>LLP Registration</h3>
+                    <p>Partnership deed drafting, name approvals, and incorporation filings for Limited Liability Partnerships with Ministry of Corporate Affairs.</p>
+                </div>
+                <div class="glass-card service-card" id="roc-compliance" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-file-shield"></i></div>
+                    <h3>ROC Compliance</h3>
+                    <p>Filing of annual returns (Form MGT-7/7A) and financial statements (Form AOC-4), maintenance of statutory registers, and event-based ROC filings.</p>
+                </div>
+                <div class="glass-card service-card" id="startup-reg" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-rocket"></i></div>
+                    <h3>Startup Registration</h3>
+                    <p>Assisting startups with DPIIT registration to avail income tax exemptions and relaxed compliance under Startup India scheme.</p>
+                </div>
+                <div class="glass-card service-card" id="msme-reg" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-industry"></i></div>
+                    <h3>MSME / Udyam Registration</h3>
+                    <p>Online Udyam registration to access priority lending, interest subvention, and governmental subsidy schemes for MSMEs.</p>
+                </div>
+                <div class="glass-card service-card" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-signature"></i></div>
+                    <h3>DSC & PAN/TAN</h3>
+                    <p>Issuance of Class 3 Digital Signature Certificate (DSC), new PAN card, TAN numbers, and modifications to corporate database files.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accounting & Financial Consulting -->
+    <section data-aos="fade-up" id="advisory" class="values-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Accounting & Financial Advisory</h2>
+                <p>Expert consulting for efficient resource allocation, strategic planning, and operational control.</p>
+            </div>
+            <div class="grid-3">
+                <div class="glass-card service-card" id="accounting" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-book-open"></i></div>
+                    <h3>Bookkeeping & Accounting</h3>
+                    <p>Outsourced maintenance of ledger accounts, bank reconciliation statement (BRS) creation, fixed assets registers, and depreciation logs.</p>
+                </div>
+                <div class="glass-card service-card" id="payroll" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-users-viewfinder"></i></div>
+                    <h3>Payroll Processing</h3>
+                    <p>Salary structuring, processing monthly payroll registers, payslip dispatch, and managing PF, ESI, and Professional Tax compliance.</p>
+                </div>
+                <div class="glass-card service-card" id="project-report" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Project Reports</h3>
+                    <p>Creating detailed financial projections, CMA data formats, debt-service coverage ratio analyses, and project reports for bank loans.</p>
+                </div>
+                <div class="glass-card service-card" id="virtual-cfo" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-user-gear"></i></div>
+                    <h3>Virtual CFO</h3>
+                    <p>Dedicated strategic support, cash flow management, budgeting reviews, financial risk analysis, and partner coordination for SMEs.</p>
+                </div>
+                <div class="glass-card service-card" id="financial-consulting" data-aos="fade-up">
+                    <div class="service-card-icon" data-aos="fade-up"><i class="fa-solid fa-compass"></i></div>
+                    <h3>Financial Consulting</h3>
+                    <p>Advising on optimal capital structure, due diligence reviews, valuation reports, and joint venture documentation assessments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Actions -->
+    <div class="floating-actions">
+        <a href="https://wa.me/919899705815" target="_blank" class="btn-float btn-whatsapp" aria-label="Contact via WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="tel:+919899705815" class="btn-float btn-phone" aria-label="Call Office Phone"><i class="fa-solid fa-phone"></i></a>
+    </div>
+
+    <!-- Back to top button -->
+    <div class="back-to-top" id="backToTop" aria-label="Back to Top"><i class="fa-solid fa-arrow-up"></i></div>
+
+    <!-- Main Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <img src="./assets/images/logo.png" alt="Sushant Kumar & Associates Logo">
+                <p>Sushant Kumar & Associates is a registered Chartered Accountant firm offering premium auditing, taxation, business setup, and strategic advisory services. Guided by professional ethics, accuracy, and absolute confidentiality.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link" aria-label="Twitter Profile"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="social-link" aria-label="Facebook Profile"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="industries.html">Industries Served</a></li>
+                    <li><a href="resources.html">Resources & Due Dates</a></li>
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Tax & Audit Services</h4>
+                <ul class="footer-links">
+                    <li><a href="services.html#income-tax">Income Tax Returns</a></li>
+                    <li><a href="services.html#gst-registration">GST Registrations</a></li>
+                    <li><a href="services.html#gst-return">GST Returns Filing</a></li>
+                    <li><a href="services.html#statutory-audit">Statutory Audit</a></li>
+                    <li><a href="services.html#incorporation">LLP & Company Setup</a></li>
+                    <li><a href="services.html#accounting">Bookkeeping & CFO</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Registered Office</h4>
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Office No. 214, 2nd Floor, Grand Plaza, Fraser Road, Patna, Bihar - 800001, India</span>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <a href="tel:+919899705815" style="color: inherit;">+91 98997 05815</a>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:sushantkrca@gmail.com" style="color: inherit;">sushantkrca@gmail.com</a>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>Mon - Sat: 10:00 AM - 6:30 PM</span>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Sushant Kumar & Associates. All rights reserved. Managed in compliance with ICAI Guidelines.</p>
+            <div class="footer-bottom-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="sitemap.html">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+
+        <!-- AOS Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <!-- Main JS -->
+    <script src="./js/main.js"></script>
+</body>
+</html>
